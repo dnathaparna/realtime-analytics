@@ -63,7 +63,7 @@ The easiest way to run the entire stack:
 
 ```bash
 # Clone the repository
-git clone https://github.com/dnathaparna/realtime-analytics.git
+git clone <repository-url>
 cd realtime-analytics
 
 # Start all services
@@ -261,7 +261,7 @@ socket.on('replay', (rows) => {
 
 Server (`/server`):
 - `MONGO_URI` - MongoDB connection string (default: `mongodb://mongo:27017/realtime`)
-- `JWT_SECRET` - Secret for JWT authentication (default: `dev-secret`)
+- `JWT_SECRET` - Secret for JWT authentication (**Important**: Use a strong, unique secret in production)
 - `ALLOWED_ORIGINS` - CORS allowed origins (default: `*`)
 - `PORT` - Server port (default: `4000`)
 
